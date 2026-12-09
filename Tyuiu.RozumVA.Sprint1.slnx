@@ -1,5 +1,12 @@
 <Solution>
-  <Project Path="Tyuiu.RozumVA.Sprint1.Task0.V12.Lib/Tyuiu.RozumVA.Sprint1.Task0.V12.Lib.csproj" />
-  <Project Path="Tyuiu.RozumVA.Sprint1.Task0.V12.Test/Tyuiu.RozumVA.Sprint1.Task0.V12.Test.csproj" />
-  <Project Path="Tyuiu.RozumVA.Sprint1.Task0.V12/Tyuiu.RozumVA.Sprint1.Task0.V12.csproj" />
+  <Folder Name="/Task0/">
+    <Project Path="Tyuiu.RozumVA.Sprint1.Task0.V12.Lib/Tyuiu.RozumVA.Sprint1.Task0.V12.Lib.csproj" />
+    <Project Path="Tyuiu.RozumVA.Sprint1.Task0.V12.Test/Tyuiu.RozumVA.Sprint1.Task0.V12.Test.csproj" />
+    <Project Path="Tyuiu.RozumVA.Sprint1.Task0.V12/Tyuiu.RozumVA.Sprint1.Task0.V12.csproj" />
+  </Folder>
+  <Folder Name="/Task1/">
+    <Project Path="Tyuiu.RozumVA.Sprint1.Task1.V10.Lib/Tyuiu.RozumVA.Sprint1.Task1.V10.Lib.csproj" Id="1133fb70-89f8-40d4-838d-2f1a57b6fa61" />
+    <Project Path="Tyuiu.RozumVA.Sprint1.Task1.V10.Test/Tyuiu.RozumVA.Sprint1.Task1.V10.Test.csproj" Id="f30eb53e-e603-4ef8-b600-828fb0da35c5" />
+    <Project Path="Tyuiu.RozumVA.Sprint1.Task1.V10/Tyuiu.RozumVA.Sprint1.Task1.V10.csproj" Id="c1913f04-6563-4976-9221-b54e3b30c395" />
+  </Folder>
 </Solution>
